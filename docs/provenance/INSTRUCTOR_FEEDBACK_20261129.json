@@ -1,0 +1,71 @@
+{
+  "scope": "Instructor feedback: explain the 48-feature MLP representation, distinguish unsuccessful CARLA 0.9.16 trials from future standardized simulator comparisons, revise the abstract, and publish retained Webots controller source. Scientific observations and recorded experiment metrics are unchanged.",
+  "base_commit": "98e9824bf76637c01b03ac8165e00ec5295b416c",
+  "historical_receipts_remain_snapshots": true,
+  "changed_files": [
+    {
+      "path": "README.md",
+      "previous_sha256": "6838d11aa9841ee30c67d256240f2cec373af425b0cf66d1e13379e51959fd66",
+      "current_sha256": "72f856f2cc0dce4b259d769ec91742a9badaaf23c6a0685b6dfba310f7320efa"
+    },
+    {
+      "path": "docs/setup.md",
+      "previous_sha256": "4aecac676a1350bb06bef329ded9326b2f277184af6394e3c69350b1bb439e49",
+      "current_sha256": "5454af82ededf699a816cb27b7b1fe2e0b2b430c57e75fffc225f551f830b2fe"
+    },
+    {
+      "path": "docs/report.pdf",
+      "previous_sha256": "684d26f973f20986ddb8fdf674cc0f55a2a1da393d8b3de2f3cc43e74ea4cbea",
+      "current_sha256": "905264361a7349e6c5444b49c3fee5b96e29f8a4c3534fb3e13f577d4aed40d2"
+    },
+    {
+      "path": "docs/report-source/README.md",
+      "previous_sha256": "a884038c45f4c9f0555e6cba97809f2dc43d6763067986638db2c7509ce3b120",
+      "current_sha256": "cf6d027148fea543b25350705677f1238ba66b23e8e061d6843f75ba6ad98f63"
+    },
+    {
+      "path": "docs/report-source/main.tex",
+      "previous_sha256": "e84f450d500d1345652ff5866ec8de3fcdd77530a8cc2c882f72d238fe0aa7e4",
+      "current_sha256": "ffa51bb4cea390b3e39f6defe7c78a76cf81b1646bfe0624d80d9b022d684deb"
+    },
+    {
+      "path": "docs/report-source/references.bib",
+      "previous_sha256": "545c6569a6e0820b973c03beb5c637de3c8425240383619162dcbecc79d16aea",
+      "current_sha256": "c7ed5465a50c035dd8a6797263fb139cea478e8a1b2724a2d1a1ca7b597534a6"
+    }
+  ],
+  "controller_files": [
+    {
+      "path": "webots/controllers/backmarker_driver/backmarker_driver.py",
+      "sha256": "93f2a4005193384a1e7188a2ff2a4c05ea9d9febfab46f41fe385de64e6dd8c4",
+      "bytes": 4972
+    },
+    {
+      "path": "webots/controllers/hotlap_recorder/hotlap_recorder.py",
+      "sha256": "72bf52c3a17a3cf03d438ed9896d8f74d0a5795c50cb35f810d3acace26a15d1",
+      "bytes": 28668
+    },
+    {
+      "path": "webots/controllers/race_recorder/race_recorder.py",
+      "sha256": "283f7f224fed1d6f6d25a897711049354bfdbfa422f51b41a0f7d7b1b3827cd4",
+      "bytes": 5483
+    },
+    {
+      "path": "webots/controllers/stationary_race_obstacle/stationary_race_obstacle.py",
+      "sha256": "8f9dee3c571e878fcb9cba49661d1be45cc30c2e3a4519605279b4b483ab0885",
+      "bytes": 775
+    },
+    {
+      "path": "webots/controllers/tournament_director/tournament_director.py",
+      "sha256": "ecd3d828116014d2dc9bd974a740503076e6705b889fe4c3e3139698f51f5969",
+      "bytes": 8255
+    },
+    {
+      "path": "webots/controllers/tournament_racer/tournament_racer.py",
+      "sha256": "5b355c5baf42705de2b410e4b73cc2c1aea6bcebfc85806f2246e4e66443b625",
+      "bytes": 26787
+    }
+  ],
+  "controller_scope": "Original-study racer and director match the recorded private study inventory; the four other files are retained local sources, with usage scope documented in the controller README.",
+  "external_artifact_limits": "Full weights, data, configuration and physical race reproduction assets are not bundled."
+}

@@ -2,8 +2,9 @@
 
 Run commands from the repository root into fresh output directories. The
 [report](report.pdf), [116-second demo](demo.mp4) and [study summary](final_study.md)
-describe completed experiments. The source is public; model weights, complete
-datasets and the original runtime are separate artifacts.
+describe completed experiments. The project source includes the base
+[Webots controllers](../webots/controllers/README.md). Model weights, complete
+datasets, configuration and the full runtime environment remain separate artifacts.
 
 ## CPU installation and portable results
 

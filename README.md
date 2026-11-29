@@ -91,7 +91,7 @@ bundled here. See [setup](docs/setup.md) and the
 | Location | Contents |
 | --- | --- |
 | [docs](docs/README.md) | Report, presentations, study protocol and evidence. |
-| [src/race_lidar](src/race_lidar) and [webots](webots) | Base-study perception, driving, control and simulation code. |
+| [src/race_lidar](src/race_lidar) and [webots/controllers](webots/controllers/README.md) | Base-study perception, driving, control and simulation code. |
 | [scripts](scripts/README.md) and [training](training/README.md) | Commands, data preparation, training and evaluation. |
 | [tests](tests), [reproduction](reproduction/README.md) and [examples](examples) | Regression checks, saved evidence and fixtures. |
 | [experiments](experiments/README.md) | Later engineering changes, source overlays and negative results. |

@@ -1,8 +1,9 @@
 # Report build
 
 This is a revised copy of the source-verified course report. It adds the
-confidence-swept simulated DEV BEV AP results and records the actual CARLA
-setup outcome. The earlier report and experimental inputs are preserved.
+confidence-swept simulated DEV BEV AP results, records the actual CARLA
+setup outcome, and discusses the 48-feature policy bottleneck and future
+standardized benchmarks. The earlier report and experimental inputs are preserved.
 
 Compile with Tectonic 0.17.0 from this directory:
 
